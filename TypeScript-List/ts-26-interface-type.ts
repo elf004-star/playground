@@ -1,4 +1,4 @@
-// JavaScript - 没有这两个概念
+// JavaScript - 没有这两个概念(Interface 和 Type)
 
 // 1. Interface 可以重复声明（合并）
 interface Person {
